@@ -24,3 +24,6 @@ minimumReleaseAgeExclude:
   - '@laststance/redux-storage-middleware'
   - '@laststance/react-next-eslint-plugin'
 verifyStoreIntegrity: true
+
+overrides:
+  'undici@^7': '7.30.1'
