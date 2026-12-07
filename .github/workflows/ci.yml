@@ -102,7 +102,7 @@ jobs:
           retention-days: 7
 
       - name: Install field-notes dependencies
-        run: pnpm install --ignore-workspace
+        run: pnpm install
         working-directory: examples/field-notes
 
       - name: Install Playwright browsers for field-notes
